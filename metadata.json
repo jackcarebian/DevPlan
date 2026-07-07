@@ -1,0 +1,6 @@
+{
+  "name": "Growth Web Developer Planner",
+  "description": "An interactive daily workspace, planner, and utility dashboard for Growth Web Developers to manage tasks, analyze leads, utilize UTM and JSON-LD tools, and export structured plans neatly to Excel/Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
